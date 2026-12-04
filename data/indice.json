@@ -1,8 +1,10 @@
 [
   {"id":"01-abertura-e-certificado","titulo":"Abertura e certificado","paginaInicial":1,"paginaFinal":3},
   {"id":"05-oracao-matutina-e-vespertina","titulo":"Oração Matutina e Vespertina","paginaInicial":23,"paginaFinal":52},
+  {"id":"42-oracoes-variadas","titulo":"Orações Variadas"},
   {"id":"36-ladainhas","titulo":"Ladainhas"},
   {"id":"37-tercos","titulo":"Terços"},
+  {"id":"43-novenas","titulo":"Novenas"},
   {"id":"41-oficio-do-sacramento-do-santo-batismo-ampliado","titulo":"Ofício do Sacramento do Santo Batismo (ampliado)"},
   {"id":"40-oficios-pastorais","titulo":"Ofícios Pastorais"},
   {"id":"19-celebracao-e-bencao-matrimonial","titulo":"Celebração e Bênção Matrimonial","paginaInicial":182,"paginaFinal":191},
